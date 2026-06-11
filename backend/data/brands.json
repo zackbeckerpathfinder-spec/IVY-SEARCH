@@ -1,0 +1,242 @@
+{
+  "whitelist": [
+    {
+      "canonical": "Ralph Lauren",
+      "aliases": ["ralph lauren", "polo ralph lauren", "polo rl", "polo", "rl", "rrl", "double rl", "ralph", "lauren"],
+      "category": "ivy",
+      "notes": "vintage only, pre-2000 preferred"
+    },
+    {
+      "canonical": "Brooks Brothers",
+      "aliases": ["brooks brothers", "brooks bros", "brooksbrothers", "brooks", "bb", "346"],
+      "category": "ivy"
+    },
+    {
+      "canonical": "L.L. Bean",
+      "aliases": ["ll bean", "l.l. bean", "llbean", "l.l.bean", "bean", "llb"],
+      "category": "ivy"
+    },
+    {
+      "canonical": "J. Press",
+      "aliases": ["j press", "j. press", "jpress"],
+      "category": "ivy"
+    },
+    {
+      "canonical": "J.Crew",
+      "aliases": ["j crew", "j.crew", "jcrew", "wallace & barnes", "wallace and barnes"],
+      "category": "ivy",
+      "notes": "Wallace & Barnes line especially"
+    },
+    {
+      "canonical": "Drake's",
+      "aliases": ["drakes", "drake's", "drakes london"],
+      "category": "ivy"
+    },
+    {
+      "canonical": "Barbour",
+      "aliases": ["barbour", "barbour international", "barbour jacket"],
+      "category": "ivy"
+    },
+    {
+      "canonical": "Orvis",
+      "aliases": ["orvis"],
+      "category": "ivy"
+    },
+    {
+      "canonical": "Lands' End",
+      "aliases": ["lands end", "land's end", "landsend", "lands' end"],
+      "category": "ivy"
+    },
+    {
+      "canonical": "Red Wing",
+      "aliases": ["red wing", "redwing", "red wings", "red wing shoes", "redwing shoes", "rw"],
+      "category": "workwear"
+    },
+    {
+      "canonical": "Alden",
+      "aliases": ["alden", "alden shoes", "alden of new england"],
+      "category": "ivy"
+    },
+    {
+      "canonical": "Quoddy",
+      "aliases": ["quoddy", "quoddy shoes"],
+      "category": "ivy"
+    },
+    {
+      "canonical": "Rancourt",
+      "aliases": ["rancourt", "rancourt and co", "rancourt & co"],
+      "category": "ivy"
+    },
+    {
+      "canonical": "Filson",
+      "aliases": ["filson", "c.c. filson", "c c filson"],
+      "category": "workwear"
+    },
+    {
+      "canonical": "Loro Piana",
+      "aliases": ["loro piana", "lp", "loropiana"],
+      "category": "luxury"
+    },
+    {
+      "canonical": "Brunello Cucinelli",
+      "aliases": ["brunello cucinelli", "brunello", "cucinelli", "bc"],
+      "category": "luxury"
+    },
+    {
+      "canonical": "visvim",
+      "aliases": ["visvim", "vis vim"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "Kapital",
+      "aliases": ["kapital", "kapital kountry"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "Iron Heart",
+      "aliases": ["iron heart", "ironheart", "ih", "iron heart usa", "ihu"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "The Real McCoy's",
+      "aliases": ["real mccoys", "the real mccoy's", "real mccoy", "rmc", "mccoys"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "Buzz Rickson's",
+      "aliases": ["buzz ricksons", "buzz rickson's", "buzz rickson", "br"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "Oni Denim",
+      "aliases": ["oni denim", "oni", "oni denim japan"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "Studio D'Artisan",
+      "aliases": ["studio dartisan", "studio d'artisan", "d'artisan", "sda"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "The Flat Head",
+      "aliases": ["flat head", "the flat head", "flathead", "tfh"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "Samurai Jeans",
+      "aliases": ["samurai jeans", "samurai", "samurai denim"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "BEAMS PLUS",
+      "aliases": ["beams plus", "beams+", "beams"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "Needles",
+      "aliases": ["needles", "nepenthes", "needles by nepenthes"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "Nonnative",
+      "aliases": ["nonnative", "non native", "nn"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "Engineered Garments",
+      "aliases": ["engineered garments", "eg", "e.g.", "daiki suzuki"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "FDMTL",
+      "aliases": ["fdmtl", "fundamental"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "orSlow",
+      "aliases": ["orslow", "or slow"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "NEIGHBORHOOD",
+      "aliases": ["neighborhood", "nbhd", "neighbourhood"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "N.HOOLYWOOD",
+      "aliases": ["n.hoolywood", "nhoolywood", "n hoolywood"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "Blue Blue Japan",
+      "aliases": ["blue blue japan", "blue blue", "bbj"],
+      "category": "japanese"
+    },
+    {
+      "canonical": "A.P.C.",
+      "aliases": ["apc", "a.p.c.", "a.p.c"],
+      "category": "ivy"
+    },
+    {
+      "canonical": "Naked & Famous",
+      "aliases": ["naked and famous", "naked & famous", "n&f", "naf"],
+      "category": "denim"
+    },
+    {
+      "canonical": "Left Field NYC",
+      "aliases": ["left field nyc", "left field", "leftfield nyc"],
+      "category": "denim"
+    },
+    {
+      "canonical": "Levi's Vintage Clothing",
+      "aliases": ["levis vintage clothing", "levi's vintage clothing", "lvc", "levi's vintage", "levis vintage"],
+      "category": "denim"
+    },
+    {
+      "canonical": "Pendleton",
+      "aliases": ["pendleton", "pendleton woolen mills"],
+      "category": "ivy"
+    },
+    {
+      "canonical": "Gitman Vintage",
+      "aliases": ["gitman vintage", "gitman", "gitman bros"],
+      "category": "ivy"
+    },
+    {
+      "canonical": "Freeman's Sporting Club",
+      "aliases": ["freemans sporting club", "freeman's sporting club", "fsc"],
+      "category": "ivy"
+    },
+    {
+      "canonical": "Hartford",
+      "aliases": ["hartford", "hartford paris"],
+      "category": "ivy"
+    },
+    {
+      "canonical": "Universal Works",
+      "aliases": ["universal works", "uw"],
+      "category": "workwear"
+    },
+    {
+      "canonical": "Orsini",
+      "aliases": ["orsini"],
+      "category": "ivy"
+    }
+  ],
+  "excludeKeywords": [
+    "joseph a bank", "joseph a. bank", "banana republic modern",
+    "h&m", "hm", "zara", "uniqlo", "gap", "old navy", "forever 21",
+    "express", "topman", "asos", "shein", "boohoo", "primark",
+    "target", "walmart", "kohls", "macys private label",
+    "amazon essentials", "goodthreads"
+  ],
+  "itemTypes": {
+    "denim": ["jeans", "denim", "selvedge", "raw denim", "dungarees", "overalls"],
+    "shirting": ["shirt", "oxford", "button down", "broadcloth", "flannel shirt", "chambray", "work shirt", "dress shirt"],
+    "knits": ["sweater", "knitwear", "pullover", "crewneck", "turtleneck", "cardigan", "merino", "cashmere", "shetland", "lambswool"],
+    "outerwear": ["jacket", "coat", "parka", "anorak", "wax jacket", "field jacket", "barn coat", "peacoat", "overcoat", "windbreaker", "chore coat"],
+    "blazers": ["blazer", "sport coat", "sport jacket", "suit jacket", "tweed", "sportcoat"],
+    "footwear": ["shoes", "boots", "loafers", "moccasins", "oxfords", "chukkas", "derbies", "boat shoes"],
+    "accessories": ["belt", "tie", "pocket square", "cap", "hat", "scarf", "gloves", "wallet", "bag", "backpack", "tote"]
+  }
+}

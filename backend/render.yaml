@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: ivy-search-api
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3001
+      - key: EBAY_APP_ID
+        sync: false
+      - key: EBAY_CLIENT_SECRET
+        sync: false
+      - key: APIFY_TOKEN
+        sync: false
+      - key: ETSY_API_KEY
+        sync: false
+      - key: FRONTEND_URL
+        sync: false
+      - key: USE_SEED_DATA
+        value: "false"
